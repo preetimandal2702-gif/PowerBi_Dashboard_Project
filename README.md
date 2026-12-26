@@ -9,17 +9,25 @@ The dashboard provides an interactive view of key business metrics and helps ide
 Dashboard Features
 
 Interactive KPI cards for Total Sales, Average Sales, Average Rating, and Number of Items.
+
 Slicers for Outlet Location Type, Outlet Size, and Item Type.
+
 Dynamic visualizations for category-wise and outlet-wise sales analysis.
+
 Donut charts, bar charts, and sales comparison charts.
+
 User-friendly dashboard with interactive filtering.
 
 Key Learnings
 
 Performed data cleaning and transformation.
+
 Created KPIs and calculated measures using DAX.
+
 Designed interactive dashboards using Power BI.
+
 Analysed sales trends and outlet performance.
+
 Developed skills in data visualization and business analysis.
 
 

@@ -6,29 +6,31 @@ This project focuses on analysing Blinkit's sales data using Power BI to underst
 
 The dashboard provides an interactive view of key business metrics and helps identify sales trends across different item types, fat content, outlet sizes, and outlet locations.
 
+
 Dashboard Features
 
-Interactive KPI cards for Total Sales, Average Sales, Average Rating, and Number of Items.
+- Interactive KPI cards for Total Sales, Average Sales, Average Rating, and Number of Items.
 
-Slicers for Outlet Location Type, Outlet Size, and Item Type.
+- Slicers for Outlet Location Type, Outlet Size, and Item Type.
 
-Dynamic visualizations for category-wise and outlet-wise sales analysis.
+- Dynamic visualizations for category-wise and outlet-wise sales analysis.
 
-Donut charts, bar charts, and sales comparison charts.
+- Donut charts, bar charts, and sales comparison charts.
 
-User-friendly dashboard with interactive filtering.
+- User-friendly dashboard with interactive filtering.
+
 
 Key Learnings
 
-Performed data cleaning and transformation.
+- Performed data cleaning and transformation.
 
-Created KPIs and calculated measures using DAX.
+- Created KPIs and calculated measures using DAX.
 
-Designed interactive dashboards using Power BI.
+- Designed interactive dashboards using Power BI.
 
-Analysed sales trends and outlet performance.
+- Analysed sales trends and outlet performance.
 
-Developed skills in data visualization and business analysis.
+- Developed skills in data visualization and business analysis.
 
 
 Dashboard preview
